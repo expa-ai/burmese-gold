@@ -1,0 +1,14 @@
+{
+  "example_only": true,
+  "benchmark": "burmese-gold-v1",
+  "model_repository": "your-organization/your-model",
+  "model_revision": "<full commit hash>",
+  "tracks": ["reasoning", "system1"],
+  "adapter": "standard-chat",
+  "weight_format": "safetensors",
+  "precision": "bfloat16",
+  "estimated_vram_gb": 16,
+  "model_license": "<license identifier>",
+  "known_exposure_to_source_conversations": "unknown",
+  "allow_public_aggregate_results": false
+}

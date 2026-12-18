@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env*
+*.jsonl
+*.sqlite*
+*.duckdb*
+*.safetensors
+*.pt
+*.pth
+*.gguf
+*/results/
+results/
+*.json
+!fictional.json
+!submission.example.json

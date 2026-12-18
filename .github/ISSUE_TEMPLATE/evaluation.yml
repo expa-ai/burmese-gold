@@ -1,0 +1,62 @@
+name: Request a model evaluation
+description: Express interest in the Burmese Gold pilot for a public model.
+title: "[Evaluation] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Never include tokens, credentials, private links, customer data or confidential training details. Do not upload files or submit code.
+
+        We review requests manually. A request does not guarantee evaluation, a timeline or publication. The pilot considers public models that can run without custom code.
+  - type: input
+    id: repository
+    attributes:
+      label: Public model repository
+      description: Link to the model and its public model card. Access must require no credentials or approval.
+      placeholder: https://huggingface.co/organization/model
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Immutable model revision
+      description: Enter the full commit hash. Branch names and moving tags are ineligible.
+    validations:
+      required: true
+  - type: dropdown
+    id: tracks
+    attributes:
+      label: Requested tracks
+      description: Select all tracks your model supports.
+      multiple: true
+      options:
+        - Understanding
+        - Reasoning
+        - Retrieval
+        - Generation
+        - System 1
+        - Agentic
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Evaluation permissions
+      description: Link to the public terms that allow evaluation. Mention any restrictions and your relationship to the model.
+    validations:
+      required: true
+  - type: dropdown
+    id: publication
+    attributes:
+      label: Permission to publish aggregate results
+      description: Select yes only if you have authority to grant this permission.
+      options:
+        - "No or unknown"
+        - "Yes, I authorize publication of aggregate results"
+    validations:
+      required: true
+  - type: textarea
+    id: runtime
+    attributes:
+      label: Runtime and known training overlap
+      description: If known, share the weight format, precision, memory needs and any known exposure to the historical conversations. Unknown is fine.

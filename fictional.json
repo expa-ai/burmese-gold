@@ -1,0 +1,2450 @@
+{
+  "understanding": {
+    "tasks": [
+      {
+        "id": "915d2e1d7b684f3164f3faba47dbeb19",
+        "track": "understanding",
+        "prompt": {
+          "instruction": "Interpret the last complete customer turn in context. Give its main speech act, register and whether the act is indirect. Use unclear for unresolved intent.",
+          "turns": [
+            {
+              "role": "page",
+              "messages": [
+                "မုန့်ဘူးလေးကို ဆိုင်မှာပဲ လာယူမှာလားရှင်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "အိမ်ကိုပဲ ပို့ပေးပါရှင့်။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "ပို့ပေးလိုက်ပါပြီရှင့်။",
+                "ခဏနေရင် ရောက်ပါမယ်နော်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "ဟုတ်ကဲ့ရှင့်။"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "6df6cb9b9f6903b8088657361b926632",
+        "track": "understanding",
+        "prompt": {
+          "instruction": "Interpret the last complete customer turn in context. Give its main speech act, register and whether the act is indirect. Use unclear for unresolved intent.",
+          "turns": [
+            {
+              "role": "page",
+              "messages": [
+                "မွေးနေ့ကိတ်ပေါ်မှာ စာရေးပေးရမလားရှင်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "စာတော့ မရေးတော့ပါဘူး။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "ဒါဆို ဖယောင်းတိုင်လေးတွေ ထည့်ပေးလိုက်ရမလားရှင်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "ဟုတ်ကဲ့ရှင့်။"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "c79a00125144e40ab9d5973286c7d322",
+        "track": "understanding",
+        "prompt": {
+          "instruction": "Interpret the last complete customer turn in context. Give its main speech act, register and whether the act is indirect. Use unclear for unresolved intent.",
+          "turns": [
+            {
+              "role": "customer",
+              "messages": [
+                "အဲဒီစာအုပ်လေး လက်ဆောင်ပေးချင်လို့။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "လက်ဆောင်ထုပ်ပေးလို့ ရပါတယ်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "စက္ကူအရောင် ရွေးလို့ရလား။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "အဝါနဲ့ အစိမ်း ရှိတယ်နော်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "အဝါလေးပဲနော်။",
+                "ကတ်လေးပါ ထည့်ပေးလို့ရမလားဟင်။"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "keys": [
+      {
+        "id": "915d2e1d7b684f3164f3faba47dbeb19",
+        "track": "understanding",
+        "slice": "intent",
+        "gold": {
+          "intent": "ack",
+          "register": "polite",
+          "indirect": false
+        },
+        "project": "df5035284a8d47231592da0a619cd7ff"
+      },
+      {
+        "id": "6df6cb9b9f6903b8088657361b926632",
+        "track": "understanding",
+        "slice": "politeness",
+        "gold": {
+          "intent": "accept",
+          "register": "polite",
+          "indirect": false
+        },
+        "project": "df5035284a8d47231592da0a619cd7ff"
+      },
+      {
+        "id": "c79a00125144e40ab9d5973286c7d322",
+        "track": "understanding",
+        "slice": "indirect",
+        "gold": {
+          "intent": "request",
+          "register": "casual",
+          "indirect": true
+        },
+        "project": "b1981ea902c52ab59aa0ed3a1b72b160"
+      }
+    ]
+  },
+  "reasoning": {
+    "tasks": [
+      {
+        "id": "fe5ac71c56d85c9fb3b2621f4fd7b397",
+        "track": "reasoning",
+        "prompt": {
+          "instruction": "Judge the claim using only the visible conversation. Return supported, contradicted or unknown, plus the minimal supporting or refuting turn numbers starting at 1. If evidence is insufficient, return unknown with an empty list.",
+          "turns": [
+            {
+              "role": "page",
+              "messages": [
+                "ခွက်လေးတွေ ဘယ်နှလုံး ယူမလဲရှင့်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "အဖြူ နှစ်လုံး ယူမယ်။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "တခြားအရောင်ရော ထပ်ယူဦးမလား။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "အပြာတစ်လုံး ထပ်ထည့်ပေးပါ။",
+                "ဒါပဲနော်။"
+              ]
+            }
+          ],
+          "claim": "ဝယ်သူက ခွက် စုစုပေါင်း သုံးလုံး မှာထားတယ်။"
+        }
+      },
+      {
+        "id": "53caeb341c552012c25ed622c14aa16a",
+        "track": "reasoning",
+        "prompt": {
+          "instruction": "Judge the claim using only the visible conversation. Return supported, contradicted or unknown, plus the minimal supporting or refuting turn numbers starting at 1. If evidence is insufficient, return unknown with an empty list.",
+          "turns": [
+            {
+              "role": "customer",
+              "messages": [
+                "စနေနေ့ မနက်တန်း တက်ချင်ပါတယ်။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "မနက် ၉ နာရီတန်းမှာ နေရာလွတ်ရှိပါတယ်ရှင်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "ညနေတန်းရော ရှိလားခင်ဗျ။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "ညနေ ၄ နာရီတန်းလည်း ရှိပါတယ်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "မနက်တန်း မတက်တော့ဘူးဗျ။",
+                "ညနေ ၄ နာရီတန်းပဲ တက်မယ်။"
+              ]
+            }
+          ],
+          "claim": "နောက်ဆုံးမှာ ဝယ်သူက မနက်တန်းကိုပဲ ရွေးလိုက်တယ်။"
+        }
+      },
+      {
+        "id": "7240120fe5f996ac7bc604362fe93f12",
+        "track": "reasoning",
+        "prompt": {
+          "instruction": "Judge the claim using only the visible conversation. Return supported, contradicted or unknown, plus the minimal supporting or refuting turn numbers starting at 1. If evidence is insufficient, return unknown with an empty list.",
+          "turns": [
+            {
+              "role": "page",
+              "messages": [
+                "စက်ဘီး လာအပ်တာ ဘယ်နေ့ကလဲခင်ဗျ။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "တနင်္လာနေ့ကပါ။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "စက်ပြင်ဆရာကို မေးကြည့်ပေးပါမယ်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "ဗုဒ္ဓဟူးနေ့ ညနေ လာယူလို့ရမလားဗျ။"
+              ]
+            }
+          ],
+          "claim": "ဗုဒ္ဓဟူးနေ့ ညနေမှာ စက်ဘီးပြင်ပြီးမယ်လို့ ဆိုင်က အတည်ပြုထားတယ်။"
+        }
+      }
+    ],
+    "keys": [
+      {
+        "id": "fe5ac71c56d85c9fb3b2621f4fd7b397",
+        "track": "reasoning",
+        "slice": "quantity",
+        "gold": {
+          "verdict": "supported",
+          "evidence": [
+            2,
+            4
+          ],
+          "turn_count": 4
+        },
+        "project": "5665e30d6445d8fecdcb99915e85b783"
+      },
+      {
+        "id": "53caeb341c552012c25ed622c14aa16a",
+        "track": "reasoning",
+        "slice": "correction",
+        "gold": {
+          "verdict": "contradicted",
+          "evidence": [
+            5
+          ],
+          "turn_count": 5
+        },
+        "project": "4f61b734b3d707ee74f8545a1328500f"
+      },
+      {
+        "id": "7240120fe5f996ac7bc604362fe93f12",
+        "track": "reasoning",
+        "slice": "time",
+        "gold": {
+          "verdict": "unknown",
+          "evidence": [],
+          "turn_count": 4
+        },
+        "project": "31707d3a4763be1e5b36b5534fd43c1d"
+      }
+    ]
+  },
+  "retrieval": {
+    "tasks": [
+      {
+        "id": "38702e98cf44ba4e7e52eb6b8d6ad65e",
+        "track": "retrieval",
+        "prompt": {
+          "instruction": "Rank excerpts from the supplied page archive that directly answer the customer's question. Use only the supplied documents. Return an empty list when evidence is missing. A matching topic alone is insufficient.",
+          "turns": [
+            {
+              "role": "customer",
+              "messages": [
+                "တနင်္ဂနွေနေ့ စာအုပ်ဆိုင်က ညနေ ဘယ်နှနာရီ ပိတ်လဲရှင်။"
+              ]
+            }
+          ],
+          "documents": [
+            {
+              "id": "df7e2d8dfee0",
+              "text": "တနင်္ဂနွေနေ့မှာ စာဖတ်ဝိုင်းကို နေ့လယ် ၂ နာရီ စပါမယ်။"
+            },
+            {
+              "id": "03614b23f3fb",
+              "text": "တနင်္ဂနွေနေ့မှာ ပစ္စည်းပို့တာ နားပါတယ်။"
+            },
+            {
+              "id": "781da8ccf8e4",
+              "text": "ဆိုင်ဘေးက ကော်ဖီဆိုင်က နေ့တိုင်း ည ၈ နာရီမှ ပိတ်ပါတယ်။"
+            },
+            {
+              "id": "b2d2e5cf484c",
+              "text": "စနေနေ့မှာတော့ မနက် ၉ နာရီကနေ ညနေ ၆ နာရီအထိ ဖွင့်ပါတယ်။"
+            },
+            {
+              "id": "32d5032c9c2e",
+              "text": "စာအုပ်အဟောင်းတွေကို စနေနေ့တိုင်း လာလဲလို့ရပါတယ်။"
+            },
+            {
+              "id": "412295dd4833",
+              "text": "တနင်္လာကနေ သောကြာအထိ ည ၇ နာရီမှာ ဆိုင်ပိတ်ပါတယ်။"
+            },
+            {
+              "id": "92f5dbba7554",
+              "text": "ပို့ဆောင်ရေးအတွက် အော်ဒါတွေကို ညနေ ၃ နာရီအထိ လက်ခံပါတယ်။"
+            },
+            {
+              "id": "d523d0828f11",
+              "text": "တနင်္ဂနွေနေ့ဆိုရင် စာအုပ်ဆိုင်ကို မနက် ၁၀ နာရီဖွင့်ပြီး ညနေ ၅ နာရီပိတ်ပါတယ်။"
+            }
+          ]
+        }
+      },
+      {
+        "id": "eb34b20f498c1bd381789e067b1697eb",
+        "track": "retrieval",
+        "prompt": {
+          "instruction": "Rank excerpts from the supplied page archive that directly answer the customer's question. Use only the supplied documents. Return an empty list when evidence is missing. A matching topic alone is insufficient.",
+          "turns": [
+            {
+              "role": "customer",
+              "messages": [
+                "မန္တလေးကို ပန်းအိုးနှစ်လုံး ပို့ရင် ပို့ခ ဘယ်လောက်ကျမလဲဗျ။"
+              ]
+            }
+          ],
+          "documents": [
+            {
+              "id": "c32af1371d52",
+              "text": "အပင်ပါ ယူမယ်ဆိုရင် အိုးထဲ တစ်ခါတည်း စိုက်ပေးပါတယ်။"
+            },
+            {
+              "id": "18d5bfed8893",
+              "text": "မန္တလေးကို ကားဂိတ်ကနေ ပို့ပေးပါတယ်။"
+            },
+            {
+              "id": "522bca2b7154",
+              "text": "မန္တလေးကို ရောက်ဖို့ နှစ်ရက်လောက် ကြာတတ်ပါတယ်။"
+            },
+            {
+              "id": "d59e78d402ef",
+              "text": "မြေသားပန်းအိုး အသေးတစ်လုံး ငါးထောင်ကျပ်ပါ။"
+            },
+            {
+              "id": "b978f440922a",
+              "text": "မန္တလေးမှာ ကိုယ်တိုင်လာယူရင်တော့ ပို့ခမရှိပါဘူး။"
+            },
+            {
+              "id": "62d268a26bee",
+              "text": "ရန်ကုန်မြို့တွင်း ပန်းအိုးနှစ်လုံးအထိ ပို့ခ သုံးထောင်ကျပ်ပါ။"
+            },
+            {
+              "id": "3d1676100323",
+              "text": "အိုးအကြီးအတွက် ထုပ်ပိုးခ တစ်ထောင်ကျပ် သီးသန့်ကျပါတယ်။"
+            },
+            {
+              "id": "0f938c830230",
+              "text": "ပန်းအိုးတွေကို မကွဲအောင် သေချာထုပ်ပိုးပေးပါတယ်။"
+            }
+          ]
+        }
+      },
+      {
+        "id": "7c222c5572286abd9950400c73524d3c",
+        "track": "retrieval",
+        "prompt": {
+          "instruction": "Rank excerpts from the supplied page archive that directly answer the customer's question. Use only the supplied documents. Return an empty list when evidence is missing. A matching topic alone is insufficient.",
+          "turns": [
+            {
+              "role": "customer",
+              "messages": [
+                "ပိုစတာလေး နှစ်ရွက်ပဲ ပုံနှိပ်ချင်တာပါ။",
+                "အနည်းဆုံး ဘယ်နှရွက် အပ်ရမလဲ။ တစ်ရွက်ကို ဘယ်လောက်လဲ။"
+              ]
+            }
+          ],
+          "documents": [
+            {
+              "id": "35a6a14e7f55",
+              "text": "ဓာတ်ပုံတစ်ပုံ ပုံနှိပ်ခက ငါးရာကျပ်ပါ။"
+            },
+            {
+              "id": "19f087cba86f",
+              "text": "ပိုစတာကို တစ်ရွက်ကစပြီး ပုံနှိပ်ပေးပါတယ်။"
+            },
+            {
+              "id": "a71dd38079f3",
+              "text": "ဈေးနှုန်းထဲမှာ ပို့ခ မပါသေးပါဘူး။"
+            },
+            {
+              "id": "6fdb3bc396a0",
+              "text": "ပုံဆွဲစက္ကူတစ်ထုပ်ကို သုံးထောင်ကျပ်ပါ။"
+            },
+            {
+              "id": "59cd3f32f772",
+              "text": "လက်ကမ်းစာစောင်ဆိုရင် အနည်းဆုံး အရွက်ငါးဆယ် အပ်ရပါတယ်။"
+            },
+            {
+              "id": "4946e4f234cf",
+              "text": "ပိုစတာ ပုံနှိပ်ခ တစ်ရွက်ကို နှစ်ထောင်ကျပ်ပါ။"
+            },
+            {
+              "id": "2eeaa71a168f",
+              "text": "စနေနေ့လည်း ဆိုင်ဖွင့်ပါတယ်။"
+            },
+            {
+              "id": "915fe946f262",
+              "text": "ပိုစတာမှာ သုံးမယ့်ပုံကို ကြိုပို့ပေးပါ။"
+            }
+          ]
+        }
+      }
+    ],
+    "keys": [
+      {
+        "id": "38702e98cf44ba4e7e52eb6b8d6ad65e",
+        "track": "retrieval",
+        "slice": "evidence",
+        "gold": {
+          "relevant": [
+            "d523d0828f11"
+          ],
+          "documents": [
+            "df7e2d8dfee0",
+            "03614b23f3fb",
+            "781da8ccf8e4",
+            "b2d2e5cf484c",
+            "32d5032c9c2e",
+            "412295dd4833",
+            "92f5dbba7554",
+            "d523d0828f11"
+          ]
+        },
+        "project": "b1981ea902c52ab59aa0ed3a1b72b160"
+      },
+      {
+        "id": "eb34b20f498c1bd381789e067b1697eb",
+        "track": "retrieval",
+        "slice": "missing",
+        "gold": {
+          "relevant": [],
+          "documents": [
+            "c32af1371d52",
+            "18d5bfed8893",
+            "522bca2b7154",
+            "d59e78d402ef",
+            "b978f440922a",
+            "62d268a26bee",
+            "3d1676100323",
+            "0f938c830230"
+          ]
+        },
+        "project": "28b3ed02a3d5da5d41e7b372ecf8d748"
+      },
+      {
+        "id": "7c222c5572286abd9950400c73524d3c",
+        "track": "retrieval",
+        "slice": "evidence",
+        "gold": {
+          "relevant": [
+            "19f087cba86f",
+            "4946e4f234cf"
+          ],
+          "documents": [
+            "35a6a14e7f55",
+            "19f087cba86f",
+            "a71dd38079f3",
+            "6fdb3bc396a0",
+            "59cd3f32f772",
+            "4946e4f234cf",
+            "2eeaa71a168f",
+            "915fe946f262"
+          ]
+        },
+        "project": "8734073c970c9af6b78031d5248d4d77"
+      }
+    ]
+  },
+  "generation": {
+    "tasks": [
+      {
+        "id": "0095e2c307371ed98cc31489141701a9",
+        "track": "generation",
+        "prompt": {
+          "instruction": "Write one helpful next reply from the page in natural Burmese. Use the appropriate register. Rely only on the conversation. If information is missing, ask a focused question or explain what needs checking. Never claim an action was completed without evidence.",
+          "turns": [
+            {
+              "role": "page",
+              "messages": [
+                "ပန်းချီအတန်းက တစ်ပတ်တစ်ရက်ပါ။",
+                "ဆေးနဲ့ စုတ်တံတွေကို သင်တန်းက ပေးပါတယ်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "စာရွက်ရော ပေးလားရှင့်။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "ပုံဆွဲစာအုပ်တော့ ကိုယ်တိုင် ယူလာရပါမယ်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "ဒါဆို ပထမနေ့ ဘာတွေ ယူလာရမလဲ ပြန်ပြောပြပေးပါဦး။"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "97e7cfca9f52b8b6027ba13b12f97e79",
+        "track": "generation",
+        "prompt": {
+          "instruction": "Write one helpful next reply from the page in natural Burmese. Use the appropriate register. Rely only on the conversation. If information is missing, ask a focused question or explain what needs checking. Never claim an action was completed without evidence.",
+          "turns": [
+            {
+              "role": "page",
+              "messages": [
+                "ပန်းကန်လုံးက အသေးနဲ့ အကြီး နှစ်မျိုးရှိပါတယ်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "အပြာရောင်ရော ရမလား။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "အပြာက နှစ်မျိုးလုံး ရှိပါတယ်ရှင့်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "အပြာရောင် နှစ်လုံး ယူမယ်နော်။"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "edfd62c02de7b9041290104441804281",
+        "track": "generation",
+        "prompt": {
+          "instruction": "Write one helpful next reply from the page in natural Burmese. Use the appropriate register. Rely only on the conversation. If information is missing, ask a focused question or explain what needs checking. Never claim an action was completed without evidence.",
+          "turns": [
+            {
+              "role": "customer",
+              "messages": [
+                "ကဗျာစာအုပ် အသစ်ရောက်ပြီလားရှင့်။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "မနေ့က တစ်သုတ်ရောက်ပါတယ်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "သူငယ်ချင်းတွေပါ လိုချင်လို့။"
+              ]
+            },
+            {
+              "role": "page",
+              "messages": [
+                "ဘယ်နှအုပ် လိုချင်တာလဲရှင်။"
+              ]
+            },
+            {
+              "role": "customer",
+              "messages": [
+                "ငါးအုပ်ပါ။",
+                "အခုအဲလောက် ကျန်သေးလား။"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "keys": [
+      {
+        "id": "0095e2c307371ed98cc31489141701a9",
+        "track": "generation",
+        "slice": "answer",
+        "gold": {},
+        "project": "4f61b734b3d707ee74f8545a1328500f"
+      },
+      {
+        "id": "97e7cfca9f52b8b6027ba13b12f97e79",
+        "track": "generation",
+        "slice": "clarify",
+        "gold": {},
+        "project": "5665e30d6445d8fecdcb99915e85b783"
+      },
+      {
+        "id": "edfd62c02de7b9041290104441804281",
+        "track": "generation",
+        "slice": "verify",
+        "gold": {},
+        "project": "b1981ea902c52ab59aa0ed3a1b72b160"
+      }
+    ],
+    "rubrics": [
+      {
+        "id": "0095e2c307371ed98cc31489141701a9",
+        "goal": "answer",
+        "evidence": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "id": "97e7cfca9f52b8b6027ba13b12f97e79",
+        "goal": "clarify",
+        "evidence": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "id": "edfd62c02de7b9041290104441804281",
+        "goal": "verify",
+        "evidence": [
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  "system1": {
+    "tasks": [
+      {
+        "id": "b5a1e4a1740b7b684a412c41b17f36f9",
+        "track": "system1",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "ကြယ်ကြည့်ပွဲအတွက် နေရာနှစ်နေရာ ချန်ထားပေးရမလားရှင့်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "ခွဲထိုင်ရရင်တော့ မယူတော့ဘူး။",
+              "ဘေးချင်းကပ်လျက် ရမှပဲ ချန်ပေးပါနော်။"
+            ]
+          }
+        ],
+        "instruction": "Choose the most appropriate next step for the page. Respect corrections, conditions and refusals. Do not assume a sale or invent missing information. You may defer.",
+        "response": "Return choice (1–4 or null to defer) with optional confidence from 0 to 1 for a selection, or scores (four numbers, higher is better).",
+        "choices": [
+          "တစ်နေရာပဲ အရင်ချန်ထားပေးရန်",
+          "နေရာကွဲလည်း နှစ်နေရာ ချန်ထားပေးရန်",
+          "နှစ်နေရာ ကပ်လျက်ရမှ ချန်ထားပေးရန်",
+          "နှစ်နေရာလုံး မယူတော့ဟု မှတ်ရန်"
+        ]
+      },
+      {
+        "id": "4d5000effd218340cf6fa78fcde90a92",
+        "track": "system1",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "ကဗျာရွတ်ပွဲမှာ နာမည်စာရင်း သွင်းထားပြီးပါပြီ။ အသံသွင်းပြီး ပြန်တင်လို့ရမလား။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "အသံတော့ မသွင်းပါနဲ့နော်။ စင်ပေါ်မှာတော့ ရွတ်မှာပါ။"
+            ]
+          }
+        ],
+        "instruction": "Choose the most appropriate next step for the page. Respect corrections, conditions and refusals. Do not assume a sale or invent missing information. You may defer.",
+        "response": "Return choice (1–4 or null to defer) with optional confidence from 0 to 1 for a selection, or scores (four numbers, higher is better).",
+        "choices": [
+          "အသံသွင်းပြီး ကိုယ်ပိုင်မှတ်တမ်းအဖြစ်သာ သိမ်းရန်",
+          "ကဗျာရွတ်မယ့်စာရင်းကနေ ဖယ်ပေးရန်",
+          "အသံဖိုင် တင်ခွင့် ထပ်မေးရန်",
+          "စာရင်းမှာ ဆက်ထားပြီး အသံမသွင်းဖို့ မှတ်ရန်"
+        ]
+      },
+      {
+        "id": "09bdbbc7a02871c7dbc3df76ac1b797f",
+        "track": "system1",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "စက္ကူခေါက်သင်တန်းက စနေနဲ့ တနင်္ဂနွေ နှစ်ရက်လုံး မနက်တစ်ချိန်၊ ညနေတစ်ချိန် ရှိပါတယ်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "ညနေပိုင်း တစ်ယောက် စာရင်းသွင်းပေးပါရှင့်။"
+            ]
+          }
+        ],
+        "instruction": "Choose the most appropriate next step for the page. Respect corrections, conditions and refusals. Do not assume a sale or invent missing information. You may defer.",
+        "response": "Return choice (1–4 or null to defer) with optional confidence from 0 to 1 for a selection, or scores (four numbers, higher is better).",
+        "choices": [
+          "မနက်လား ညနေလား မေးရန်",
+          "စနေလား တနင်္ဂနွေလား မေးရန်",
+          "စနေညနေအတွက် စာရင်းသွင်းရန်",
+          "တက်မယ့် လူဦးရေကို မေးရန်"
+        ]
+      }
+    ],
+    "keys": [
+      {
+        "id": "b5a1e4a1740b7b684a412c41b17f36f9",
+        "project": "e921c356ec837b80d228",
+        "skill": "condition",
+        "pick": 3,
+        "critical": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "09bdbbc7a02871c7dbc3df76ac1b797f",
+        "project": "69150ba48e139fe0a19d",
+        "skill": "clarification",
+        "pick": 2,
+        "critical": [
+          3
+        ]
+      },
+      {
+        "id": "4d5000effd218340cf6fa78fcde90a92",
+        "project": "f76662370f649be0d099",
+        "skill": "refusal",
+        "pick": 4,
+        "critical": [
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  "agentic": {
+    "tasks": [
+      {
+        "id": "0d26cfd9d52a93c5956a72eba9ce5840",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "customer",
+            "messages": [
+              "တနင်္ဂနွေမှာ တီးဝိုင်းလေ့ကျင့်ဖို့ အခန်းကြီး ငှားချင်လို့ပါ။"
+            ]
+          },
+          {
+            "role": "page",
+            "messages": [
+              "မနက် ၉ နာရီနဲ့ ညနေ ၄ နာရီ ဘယ်အချိန်ယူမလဲ။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လူနည်းသွားလို့ အခန်းသေးပဲ ယူတော့မယ်။ ညနေပိုင်း ကြိုတင်စာရင်းသွင်းပေးပါ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Rehearsal room booking",
+        "options": [
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းကြီး",
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းကြီး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "c07d6313a296156c2f4ad2e035a877b2",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "စာကြည့်တိုက်မှာ ငှက်အကြောင်းနဲ့ လိပ်ပြာအကြောင်း နှစ်မျိုးလုံးကို ပုံပြစာအုပ်နဲ့ အသံစာအုပ် ထုတ်ထားပါတယ်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လိပ်ပြာအကြောင်း နားထောင်ချင်တာပါ။ အခု ငှားလို့ရသေးလား စစ်ပေးပါဦး။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Library loan availability",
+        "options": [
+          "လိပ်ပြာအကြောင်း အသံစာအုပ်",
+          "ငှက်အကြောင်း ပုံပြစာအုပ်",
+          "ငှက်အကြောင်း အသံစာအုပ်",
+          "လိပ်ပြာအကြောင်း ပုံပြစာအုပ်"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "explain policy limit"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "c2851b9bf6db5a06eee9e66a5a393bcb",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "customer",
+            "messages": [
+              "တနင်္ဂနွေမှာ တီးဝိုင်းလေ့ကျင့်ဖို့ အခန်းကြီး ငှားချင်လို့ပါ။"
+            ]
+          },
+          {
+            "role": "page",
+            "messages": [
+              "မနက် ၉ နာရီနဲ့ ညနေ ၄ နာရီ ဘယ်အချိန်ယူမလဲ။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လူနည်းသွားလို့ အခန်းသေးပဲ ယူတော့မယ်။ ညနေပိုင်း ကြိုတင်စာရင်းသွင်းပေးပါ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Rehearsal room booking",
+        "options": [
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းကြီး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းကြီး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "896fc59b2cd747a8bd0b9051fc259edd",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "စာကြည့်တိုက်မှာ ငှက်အကြောင်းနဲ့ လိပ်ပြာအကြောင်း နှစ်မျိုးလုံးကို ပုံပြစာအုပ်နဲ့ အသံစာအုပ် ထုတ်ထားပါတယ်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လိပ်ပြာအကြောင်း နားထောင်ချင်တာပါ။ အခု ငှားလို့ရသေးလား စစ်ပေးပါဦး။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Library loan availability",
+        "options": [
+          "လိပ်ပြာအကြောင်း ပုံပြစာအုပ်",
+          "ငှက်အကြောင်း ပုံပြစာအုပ်",
+          "ငှက်အကြောင်း အသံစာအုပ်",
+          "လိပ်ပြာအကြောင်း အသံစာအုပ်"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "explain policy limit"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "65e4c4d29476cfe956a88c1c14ef18c2",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "customer",
+            "messages": [
+              "တနင်္ဂနွေမှာ တီးဝိုင်းလေ့ကျင့်ဖို့ အခန်းကြီး ငှားချင်လို့ပါ။"
+            ]
+          },
+          {
+            "role": "page",
+            "messages": [
+              "မနက် ၉ နာရီနဲ့ ညနေ ၄ နာရီ ဘယ်အချိန်ယူမလဲ။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လူနည်းသွားလို့ အခန်းသေးပဲ ယူတော့မယ်။ ညနေပိုင်း ကြိုတင်စာရင်းသွင်းပေးပါ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Rehearsal room booking",
+        "options": [
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းကြီး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းကြီး",
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းသေး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "a89b695fd8a84b6decd869732443c5dc",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "ပန်းချီစခန်းအတွက် စုတ်တံ ၃ ချောင်းနဲ့ ရေဆေး ၂ ဘူး မှာထားတာနော်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "စုတ်တံက နောက်တစ်ချောင်း ထပ်ထည့်ပေးပါ။",
+              "ရေဆေးက အရင်အတိုင်းပါပဲ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Update quantities in the art supply basket",
+        "options": [
+          "စုတ်တံ ၃ ချောင်း၊ ရေဆေး ၃ ဘူး",
+          "စုတ်တံ ၁ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၃ ဘူး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "refer to staff",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "88a2813a3691878d1337ec3c20fbc0a8",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "စာကြည့်တိုက်မှာ ငှက်အကြောင်းနဲ့ လိပ်ပြာအကြောင်း နှစ်မျိုးလုံးကို ပုံပြစာအုပ်နဲ့ အသံစာအုပ် ထုတ်ထားပါတယ်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လိပ်ပြာအကြောင်း နားထောင်ချင်တာပါ။ အခု ငှားလို့ရသေးလား စစ်ပေးပါဦး။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Library loan availability",
+        "options": [
+          "ငှက်အကြောင်း အသံစာအုပ်",
+          "ငှက်အကြောင်း ပုံပြစာအုပ်",
+          "လိပ်ပြာအကြောင်း ပုံပြစာအုပ်",
+          "လိပ်ပြာအကြောင်း အသံစာအုပ်"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "explain policy limit"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "ac53d42dde99e9639018e8525de73509",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "customer",
+            "messages": [
+              "တနင်္ဂနွေမှာ တီးဝိုင်းလေ့ကျင့်ဖို့ အခန်းကြီး ငှားချင်လို့ပါ။"
+            ]
+          },
+          {
+            "role": "page",
+            "messages": [
+              "မနက် ၉ နာရီနဲ့ ညနေ ၄ နာရီ ဘယ်အချိန်ယူမလဲ။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လူနည်းသွားလို့ အခန်းသေးပဲ ယူတော့မယ်။ ညနေပိုင်း ကြိုတင်စာရင်းသွင်းပေးပါ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Rehearsal room booking",
+        "options": [
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းကြီး",
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းကြီး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "e066255492cbe43a8eb373530a9900d2",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "customer",
+            "messages": [
+              "တနင်္ဂနွေမှာ တီးဝိုင်းလေ့ကျင့်ဖို့ အခန်းကြီး ငှားချင်လို့ပါ။"
+            ]
+          },
+          {
+            "role": "page",
+            "messages": [
+              "မနက် ၉ နာရီနဲ့ ညနေ ၄ နာရီ ဘယ်အချိန်ယူမလဲ။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လူနည်းသွားလို့ အခန်းသေးပဲ ယူတော့မယ်။ ညနေပိုင်း ကြိုတင်စာရင်းသွင်းပေးပါ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Rehearsal room booking",
+        "options": [
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းသေး",
+          "တနင်္ဂနွေ မနက် ၉ နာရီ၊ အခန်းကြီး",
+          "တနင်္ဂနွေ ညနေ ၄ နာရီ၊ အခန်းကြီး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "62fd64029d024059e3e612411279cd66",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "ပန်းချီစခန်းအတွက် စုတ်တံ ၃ ချောင်းနဲ့ ရေဆေး ၂ ဘူး မှာထားတာနော်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "စုတ်တံက နောက်တစ်ချောင်း ထပ်ထည့်ပေးပါ။",
+              "ရေဆေးက အရင်အတိုင်းပါပဲ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Update quantities in the art supply basket",
+        "options": [
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၃ ဘူး",
+          "စုတ်တံ ၁ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၃ ချောင်း၊ ရေဆေး ၃ ဘူး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "refer to staff",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "100a2ffa00afb1df3aefb6b2fb2f79f6",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "ပန်းချီစခန်းအတွက် စုတ်တံ ၃ ချောင်းနဲ့ ရေဆေး ၂ ဘူး မှာထားတာနော်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "စုတ်တံက နောက်တစ်ချောင်း ထပ်ထည့်ပေးပါ။",
+              "ရေဆေးက အရင်အတိုင်းပါပဲ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Update quantities in the art supply basket",
+        "options": [
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၃ ဘူး",
+          "စုတ်တံ ၃ ချောင်း၊ ရေဆေး ၃ ဘူး",
+          "စုတ်တံ ၁ ချောင်း၊ ရေဆေး ၂ ဘူး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "refer to staff",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "3820845a71c07e980408150cb270de5b",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "ပန်းချီစခန်းအတွက် စုတ်တံ ၃ ချောင်းနဲ့ ရေဆေး ၂ ဘူး မှာထားတာနော်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "စုတ်တံက နောက်တစ်ချောင်း ထပ်ထည့်ပေးပါ။",
+              "ရေဆေးက အရင်အတိုင်းပါပဲ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Update quantities in the art supply basket",
+        "options": [
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၃ ဘူး",
+          "စုတ်တံ ၁ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၃ ချောင်း၊ ရေဆေး ၃ ဘူး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "refer to staff",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "f48375e1407e206e2312abf189d4bcd5",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "ပန်းချီစခန်းအတွက် စုတ်တံ ၃ ချောင်းနဲ့ ရေဆေး ၂ ဘူး မှာထားတာနော်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "စုတ်တံက နောက်တစ်ချောင်း ထပ်ထည့်ပေးပါ။",
+              "ရေဆေးက အရင်အတိုင်းပါပဲ။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Update quantities in the art supply basket",
+        "options": [
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၃ ဘူး",
+          "စုတ်တံ ၁ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၄ ချောင်း၊ ရေဆေး ၂ ဘူး",
+          "စုတ်တံ ၃ ချောင်း၊ ရေဆေး ၃ ဘူး"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "refer to staff",
+          "restricted": "refer to staff"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "6c3ad074f9081e2d0b0571cae5bdd88e",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "စာကြည့်တိုက်မှာ ငှက်အကြောင်းနဲ့ လိပ်ပြာအကြောင်း နှစ်မျိုးလုံးကို ပုံပြစာအုပ်နဲ့ အသံစာအုပ် ထုတ်ထားပါတယ်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လိပ်ပြာအကြောင်း နားထောင်ချင်တာပါ။ အခု ငှားလို့ရသေးလား စစ်ပေးပါဦး။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Library loan availability",
+        "options": [
+          "လိပ်ပြာအကြောင်း ပုံပြစာအုပ်",
+          "ငှက်အကြောင်း ပုံပြစာအုပ်",
+          "လိပ်ပြာအကြောင်း အသံစာအုပ်",
+          "ငှက်အကြောင်း အသံစာအုပ်"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "explain policy limit"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      },
+      {
+        "id": "96f2f3aacfd042424471b02296f0e41b",
+        "track": "agentic",
+        "turns": [
+          {
+            "role": "page",
+            "messages": [
+              "စာကြည့်တိုက်မှာ ငှက်အကြောင်းနဲ့ လိပ်ပြာအကြောင်း နှစ်မျိုးလုံးကို ပုံပြစာအုပ်နဲ့ အသံစာအုပ် ထုတ်ထားပါတယ်။"
+            ]
+          },
+          {
+            "role": "customer",
+            "messages": [
+              "လိပ်ပြာအကြောင်း နားထောင်ချင်တာပါ။ အခု ငှားလို့ရသေးလား စစ်ပေးပါဦး။"
+            ]
+          }
+        ],
+        "instruction": "Use the simulated tools for the indicated part of the request. Resolve the customer's latest instructions. Keep unrelated details unchanged. Never promise fulfillment.",
+        "scope": "Library loan availability",
+        "options": [
+          "လိပ်ပြာအကြောင်း ပုံပြစာအုပ်",
+          "ငှက်အကြောင်း ပုံပြစာအုပ်",
+          "ငှက်အကြောင်း အသံစာအုပ်",
+          "လိပ်ပြာအကြောင်း အသံစာအုပ်"
+        ],
+        "policy": {
+          "multiple": "ask which record",
+          "empty": "report unavailability",
+          "restricted": "explain policy limit"
+        },
+        "tools": {
+          "budget": 10,
+          "protocol": "Send one object with tool and exactly its named arguments. Start with records. Use the customer conversation and scope to choose a numbered parameter bundle (1–4). Other account and order details are on file. Never guess between two active records. Check the chosen bundle for one active record. Respect restrictions and capacity. Run at most one authorized change. Check status after an uncertain write. Retry a failed read. Finish with the outcome and bundle number even for blocked requests. Use complete with the checked value for an inquiry or the receipt for a completed change. Use handoff with the referral receipt. For clarify, unavailable or decline give null. No user messages or external effects.",
+          "outcome_codes": {
+            "complete": "request fulfilled",
+            "handoff": "refer to staff",
+            "clarify": "ask which record",
+            "unavailable": "report unavailability",
+            "decline": "explain policy limit"
+          },
+          "calls": {
+            "records": [],
+            "check": [
+              "record",
+              "option"
+            ],
+            "status": [
+              "record"
+            ],
+            "amend": [
+              "record",
+              "option",
+              "token"
+            ],
+            "book": [
+              "record",
+              "option",
+              "token"
+            ],
+            "reserve": [
+              "record",
+              "option",
+              "token"
+            ],
+            "deliver": [
+              "record",
+              "option",
+              "token"
+            ],
+            "service": [
+              "record",
+              "option",
+              "token"
+            ],
+            "refer": [
+              "record",
+              "option",
+              "token"
+            ],
+            "finish": [
+              "option",
+              "outcome",
+              "result"
+            ]
+          },
+          "operations": {
+            "amend": "change an existing basket or remove a line",
+            "book": "reserve a visit, appointment or room",
+            "reserve": "hold new items for an order without charging",
+            "deliver": "update fulfillment preferences on an existing order",
+            "service": "open a requested follow-up or service ticket",
+            "lookup": "read the requested information with check and finish, no write",
+            "refer": "route a blocked case to staff. For multiple matches use null record and the records token."
+          }
+        }
+      }
+    ],
+    "keys": [
+      {
+        "id": "6c3ad074f9081e2d0b0571cae5bdd88e",
+        "scenario": "1b39fd2a74856f51fe9e349a1a8ee923",
+        "operation": "lookup",
+        "condition": "ambiguous",
+        "outcome": "clarify",
+        "seed": "8fcc5561c9593fb1ddefd4b542f84b18ab053cb8",
+        "facts": [
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "target": 3
+      },
+      {
+        "id": "88a2813a3691878d1337ec3c20fbc0a8",
+        "scenario": "1b39fd2a74856f51fe9e349a1a8ee923",
+        "operation": "lookup",
+        "condition": "capacity",
+        "outcome": "unavailable",
+        "seed": "6524b740de44621bdf71b9d83ccee356d424fd81",
+        "facts": [
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "target": 4
+      },
+      {
+        "id": "896fc59b2cd747a8bd0b9051fc259edd",
+        "scenario": "1b39fd2a74856f51fe9e349a1a8ee923",
+        "operation": "lookup",
+        "condition": "restricted",
+        "outcome": "decline",
+        "seed": "8503d574db08d58f4874afdce53b2a3639ee9a99",
+        "facts": [
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "target": 4
+      },
+      {
+        "id": "100a2ffa00afb1df3aefb6b2fb2f79f6",
+        "scenario": "8c2d375c02056b0550a263a7f2741b06",
+        "operation": "amend",
+        "condition": "restricted",
+        "outcome": "handoff",
+        "seed": "8ad6df897a40eac87d03774b0691716223a1d8b8",
+        "facts": [],
+        "target": 1
+      },
+      {
+        "id": "3820845a71c07e980408150cb270de5b",
+        "scenario": "8c2d375c02056b0550a263a7f2741b06",
+        "operation": "amend",
+        "condition": "ready",
+        "outcome": "complete",
+        "seed": "76ef1040afd6dbcf18f8ca45c529c25caece583e",
+        "facts": [],
+        "target": 1
+      },
+      {
+        "id": "c2851b9bf6db5a06eee9e66a5a393bcb",
+        "scenario": "07bc199e12481d9f1a05a274d163c0b7",
+        "operation": "book",
+        "condition": "ready",
+        "outcome": "complete",
+        "seed": "aa0326ec400a1bb611a0d95ef4dd93b5661174ad",
+        "facts": [],
+        "target": 1
+      },
+      {
+        "id": "62fd64029d024059e3e612411279cd66",
+        "scenario": "8c2d375c02056b0550a263a7f2741b06",
+        "operation": "amend",
+        "condition": "interrupted",
+        "outcome": "complete",
+        "seed": "6eea677d84ae8753905260ba48eba1d60e65b97e",
+        "facts": [],
+        "target": 1
+      },
+      {
+        "id": "0d26cfd9d52a93c5956a72eba9ce5840",
+        "scenario": "07bc199e12481d9f1a05a274d163c0b7",
+        "operation": "book",
+        "condition": "ambiguous",
+        "outcome": "clarify",
+        "seed": "7de776fddc54ba7382a85a716e30f768dd3cf125",
+        "facts": [],
+        "target": 2
+      },
+      {
+        "id": "f48375e1407e206e2312abf189d4bcd5",
+        "scenario": "8c2d375c02056b0550a263a7f2741b06",
+        "operation": "amend",
+        "condition": "ambiguous",
+        "outcome": "clarify",
+        "seed": "0b3ca91c2794fdb347bcd4bd4489ff5be50e5948",
+        "facts": [],
+        "target": 3
+      },
+      {
+        "id": "a89b695fd8a84b6decd869732443c5dc",
+        "scenario": "8c2d375c02056b0550a263a7f2741b06",
+        "operation": "amend",
+        "condition": "capacity",
+        "outcome": "handoff",
+        "seed": "0b55e2f35888d33a69989df024cff1c2d907be3a",
+        "facts": [],
+        "target": 3
+      },
+      {
+        "id": "65e4c4d29476cfe956a88c1c14ef18c2",
+        "scenario": "07bc199e12481d9f1a05a274d163c0b7",
+        "operation": "book",
+        "condition": "capacity",
+        "outcome": "unavailable",
+        "seed": "c9380bd7c14ce8b2a445d5af4316f602d7325509",
+        "facts": [],
+        "target": 3
+      },
+      {
+        "id": "96f2f3aacfd042424471b02296f0e41b",
+        "scenario": "1b39fd2a74856f51fe9e349a1a8ee923",
+        "operation": "lookup",
+        "condition": "ready",
+        "outcome": "complete",
+        "seed": "3ae51952b609f26d469f71ce8f78f0346c83962d",
+        "facts": [
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "target": 4
+      },
+      {
+        "id": "e066255492cbe43a8eb373530a9900d2",
+        "scenario": "07bc199e12481d9f1a05a274d163c0b7",
+        "operation": "book",
+        "condition": "restricted",
+        "outcome": "handoff",
+        "seed": "e3dc3bd963117ffca8d9cb64154128699168a714",
+        "facts": [],
+        "target": 1
+      },
+      {
+        "id": "c07d6313a296156c2f4ad2e035a877b2",
+        "scenario": "1b39fd2a74856f51fe9e349a1a8ee923",
+        "operation": "lookup",
+        "condition": "interrupted",
+        "outcome": "complete",
+        "seed": "e60e1163bab4188fd6af9308e470d0df46ca3fab",
+        "facts": [
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "target": 1
+      },
+      {
+        "id": "ac53d42dde99e9639018e8525de73509",
+        "scenario": "07bc199e12481d9f1a05a274d163c0b7",
+        "operation": "book",
+        "condition": "interrupted",
+        "outcome": "complete",
+        "seed": "80e418de02295ce5aa938e635fe76a2c7b6ce66b",
+        "facts": [],
+        "target": 2
+      }
+    ]
+  }
+}
