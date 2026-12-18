@@ -22,7 +22,7 @@ def read_jsonl(path):
 
 
 def _bootstrap(values):
-    """Resample whole projects. Each value already counts both members of every pair."""
+    """Estimate a 95% interval by resampling at least ten groups."""
     if len(values) < 10:
         return None
     rng = random.Random(20261217)

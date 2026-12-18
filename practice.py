@@ -56,7 +56,7 @@ def summary(track, result):
     if track=="system1":
         return f'{result["items"]} items  accuracy {result["accuracy"]:.1%}   coverage {result["coverage"]:.1%}'
     if track=="generation":
-        return f'{result["valid"]}/{result["items"]} replies in format   needs human review'
+        return f'{result["valid"]}/{result["items"]} replies in format   quality unscored'
     if track=="retrieval":
         m = result["metrics"]
         return (f'{result["items"]} items  recall@5 (answerable) {m["recall_at_5"]:.1%}   '

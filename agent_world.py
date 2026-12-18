@@ -1,8 +1,7 @@
-"""Local stateful, reset-per-run business simulator. No live integrations.
+"""Local simulator for Agentic practice. Each run starts with a fresh state.
 
-Agent-visible behavior depends on simulated context and submitted arguments.
-Grading uses a separate target after the run. No step compares the chosen
-option to the human key to tell the model what to try next.
+Tool responses reflect the simulated state and the arguments supplied.
+The grader compares the final outcome with the practice key after the run.
 """
 from collections import defaultdict
 from hashlib import sha256
@@ -160,8 +159,7 @@ class World:
         elif condition != "ready" or name != self.op:
             return self._error("operation_not_permitted", True)
         field = "referral" if name == "refer" else FIELDS[name]
-        # A wrong-but-valid bundle really commits the wrong change. It never
-        # gets rejected on the strength of a private answer key.
+        # Apply the selected option. The grader checks it against the request later.
         self.state = dict(record=record, field=field, option=n, value=self.task["options"][n-1],
                           receipt=self._id("receipt"), revision=2)
         if self.condition == "interrupted":

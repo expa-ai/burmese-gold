@@ -1,5 +1,5 @@
 name: Request a model evaluation
-description: Express interest in the Burmese Gold pilot for a public model.
+description: Request a private evaluation of a public model on one or more Gold v1 tracks.
 title: "[Evaluation] "
 body:
   - type: markdown
@@ -7,27 +7,27 @@ body:
       value: |
         **This issue is public.** Never include tokens, credentials, private links, customer data or confidential training details. Do not upload files or submit code.
 
-        We review requests manually. A request does not guarantee evaluation, a timeline or publication. The pilot considers public models that can run without custom code.
+        Organizers review requests manually. The pilot supports publicly accessible models that run without custom code. Submitting a request does not guarantee an evaluation or publication.
   - type: input
     id: repository
     attributes:
       label: Public model repository
-      description: Link to the model and its public model card. Access must require no credentials or approval.
+      description: Link to the model and model card. Anyone should be able to access them without signing in or requesting approval. Leaderboard entries link to public Hugging Face models.
       placeholder: https://huggingface.co/organization/model
     validations:
       required: true
   - type: input
     id: revision
     attributes:
-      label: Immutable model revision
-      description: Enter the full commit hash. Branch names and moving tags are ineligible.
+      label: Model revision
+      description: Enter the full commit hash. For Hugging Face models, use all 40 characters.
     validations:
       required: true
   - type: dropdown
     id: tracks
     attributes:
       label: Requested tracks
-      description: Select all tracks your model supports.
+      description: Choose the tracks you want evaluated.
       multiple: true
       options:
         - Understanding
@@ -59,4 +59,4 @@ body:
     id: runtime
     attributes:
       label: Runtime and known training overlap
-      description: If known, share the weight format, precision, memory needs and any known exposure to the historical conversations. Unknown is fine.
+      description: Share the weight format, precision, memory needs and any known training overlap with Gold v1. You can leave unknown details blank.

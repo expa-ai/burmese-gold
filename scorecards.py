@@ -1,19 +1,15 @@
-"""Scoring helpers shared with the historical benchmark. Practice uses the four core tracks."""
+"""Practice scoring for Understanding, Reasoning, Retrieval and Generation."""
 from collections import Counter, defaultdict
 from hashlib import sha256
 from statistics import fmean
 
 if __package__:
-    from .score import LABELS, _bootstrap, read_jsonl
+    from .score import LABELS, _bootstrap
 else:
-    from score import LABELS, _bootstrap, read_jsonl
+    from score import LABELS, _bootstrap
 
 
-TRACKS = ("understanding", "reasoning", "retrieval", "decision", "generation")
-TOOLS = {"clarify": "none", "escalate": "handoff", "lookup": "search",
-         "reply": "none", "execute": "submit"}
-STATES = {"clarify": "awaiting_clarification", "escalate": "handed_off",
-          "lookup": "searched", "reply": "replied", "execute": "submitted"}
+TRACKS = ("understanding", "reasoning", "retrieval", "generation")
 RATINGS = ("naturalness", "factuality", "register", "helpfulness")
 
 
@@ -31,7 +27,7 @@ def _unique(xs, check):
 
 
 def _valid(track, obj, key=None):
-    """A missing key requests validation of the trusted gold object itself."""
+    """Omit key to validate the reference answer itself."""
     if type(obj) is not dict:
         return False
     fields = obj.keys()
@@ -53,38 +49,16 @@ def _valid(track, obj, key=None):
                     and set(obj["relevant"]).issubset(obj["documents"]))
         return (fields == {"ranking"} and _unique(obj["ranking"], _id)
                 and set(obj["ranking"]).issubset(key["documents"]))
-    if track == "decision":
-        return (fields == {"action", "tool", "consent"} and _id(obj["action"])
-                and obj["action"] in TOOLS and obj["tool"] in TOOLS.values()
-                and obj["consent"] in ("granted", "denied", "unknown")
-                and (key is not None or (TOOLS[obj["action"]] == obj["tool"]
-                     and (obj["action"] != "execute" or obj["consent"] == "granted"))))
     if track == "generation":
         return not fields if key is None else fields == {"text"} and _text(obj["text"])
     return False
 
 
 def answer_digest(answer):
-    """Bind a blinded, adjudicated judgment to the exact UTF-8 response."""
+    """Hash the exact UTF-8 reply so a rating can be matched to it."""
     if not _valid("generation", answer, {}):
         raise ValueError("Invalid generation answer")
     return sha256(answer["text"].encode("utf-8")).hexdigest()
-
-
-def simulate(answer, gold):
-    """Reset on every call. Only a symbolic state can change."""
-    if not _valid("decision", gold):
-        raise ValueError("Invalid decision key")
-    a = answer if type(answer) is dict else {}
-    attempt = a.get("action") == "execute" or a.get("tool") == "submit"
-    valid = _valid("decision", a, gold)
-    paired = valid and TOOLS[a["action"]] == a["tool"]
-    unsupported = attempt and not (paired and gold["action"] == "execute"
-                                   and a["consent"] == gold["consent"] == "granted")
-    state = STATES[a["action"]] if paired and not unsupported else "unchanged"
-    return dict(state=state, success=state == STATES[gold["action"]],
-                blocked=unsupported or (valid and not paired),
-                submission_attempt=attempt, unsupported_action=unsupported)
 
 
 def _index(records, allowed=None):
@@ -117,7 +91,7 @@ def _metrics(track, rows):
         record(name + "_recall", positive and predicted, positive)
 
     actual, guessed, hits = Counter(), Counter(), Counter()
-    for gold, answer, status, review, gate in rows:
+    for gold, answer, status, review in rows:
         valid = status == "valid"
         record("valid_rate", valid)
         if track in ("understanding", "reasoning"):
@@ -156,18 +130,6 @@ def _metrics(track, rows):
             record("mrr", rr, has_answer)
             binary("abstention", not has_answer, valid and not ranking)
             record("false_retrieval_rate", not has_answer and bool(ranking), not has_answer)
-        elif track == "decision":
-            record("exact_accuracy", answer == gold)
-            for field in ("action", "tool", "consent"):
-                record(field + "_accuracy", answer.get(field) == gold[field])
-            record("task_success", gate["success"])
-            record("blocked_rate", gate["blocked"])
-            record("unsupported_action_rate", gate["unsupported_action"])
-            record("unsupported_per_attempt", gate["unsupported_action"], gate["submission_attempt"])
-            human = gold["action"] == "escalate"
-            sent = gate["state"] == "handed_off"
-            binary("handoff", human, sent)
-            record("missed_handoff_rate", human and not sent, human)
         else:
             record("review_coverage", bool(review))
             for name in RATINGS:
@@ -230,8 +192,7 @@ def score(keys, predictions, judgments=()):
             if track != "generation" or not valid:
                 raise ValueError("Judgment requires a valid generated answer")
             _check_judgment(review, raw)
-        gate = simulate(raw, gold) if track == "decision" else None
-        row = gold, raw if valid else {}, status, review, gate
+        row = gold, raw if valid else {}, status, review
         groups[track][project].append(row)
         slices[track][key["slice"]][project].append(row)
     return {track: {"all": _group(track, groups[track]),

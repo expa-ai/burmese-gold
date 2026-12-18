@@ -1,4 +1,4 @@
-"""Score shuffled four-way choices. All reported accuracies use the full key set
+"""Score four-way choices in the order presented. All reported accuracies use the full key set
 unless an attempt, confidence threshold or other subset is explicitly indicated.
 """
 from collections import Counter, defaultdict
