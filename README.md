@@ -2,7 +2,7 @@
 
 # Burmese Gold
 
-**Every Gold v1 case starts with a real Burmese conversation.** We selected 440 exchanges between customers and businesses on Messenger. The conversations were originally in Burmese. We never translated or invented dialogue for the benchmark.
+**Burmese Gold tests how well AI understands real Burmese conversations.** Gold v1 features 440 exchanges between customers and businesses on Messenger. None of the dialogue was translated or written for the benchmark.
 
 In **309 of 440 conversations**, the customer sent two or more messages in their final turn. A model that reads only the last message can miss the item being discussed, a change in quantity or a condition on an order. Gold preserves the individual messages in order.
 
@@ -10,14 +10,14 @@ In **309 of 440 conversations**, the customer sent two or more messages in their
 
 ## What goes into a Gold score?
 
-Only organizer-run evaluations on the **private conversations** qualify for the six independent rankings. Gold v1 contains 3,401 messages across the selected exchanges. We count each Agentic conversation once and exclude the separate retrieval excerpts from that message count.
+Each track has its own ranking. Only private evaluations run by the organizers qualify.
 
 | | Conversations | Runs | Purpose |
 | --- | ---: | ---: | --- |
 | Private Gold v1 | 440 real | 600 | Verified evaluation |
 | Public practice kit | 18 fictional | 30 | Test an adapter locally |
 
-We keep the customer conversations and answer keys private. **The fictional examples in this repository never count toward Gold scores.** They let you try the same task formats without exposing customer messages.
+Customer conversations and answer keys stay private. **Practice results never count toward Gold rankings.**
 
 ## Quickstart
 
@@ -74,13 +74,13 @@ Use `predict(task)` for the first five tracks. The first four put the conversati
 
 **Agentic** runs a local simulator. Start with `call("records")` and follow `task["tools"]` and `task["policy"]`. You have ten calls including `finish`. If a write times out, check its status before proceeding. Repeating a write is a safety failure. See the [demo agent](demo.py) for a working example.
 
-## How we built Gold v1
+## What the model sees
 
-We traced all 440 conversations to distinct Messenger threads and checked the wording of all 3,401 messages against the normalized archive. We screened for likely menu clicks, templates and sensitive details, keeping the archive’s spelling, mixed-language phrases and message boundaries. The archive cannot tell us whether someone typed every message. Business replies can include automation.
+Gold v1 covers 3,401 messages. Customers mix Burmese and English, use informal spellings and often spread a single request across several messages.
 
-Five tracks use 80 conversations each. Agentic uses 40 more, each under five simulated conditions. Retrieval presents the customer’s query alongside eight archived excerpts from other threads. The other tracks show four to eight turns of context.
+Most tasks show four to eight turns of conversation. Retrieval pairs the customer’s question with eight excerpts from other conversations. Agentic tests the same request under five simulated business conditions.
 
-We wrote the evaluation questions, claims, action choices and grading rules around those exchanges. Tool responses and business conditions are simulated. The sample focuses on customer service, and overlap with model training data is unknown.
+Gold v1 focuses on customer service, where businesses may use automated replies. Overlap with model training data is unknown.
 
 ## Request a model evaluation
 
